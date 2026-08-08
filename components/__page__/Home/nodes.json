@@ -1,0 +1,33 @@
+{
+  "$schema": "https://opennoodl.dev/schemas/nodes-v2.json",
+  "componentId": "e4ba1560-3a22-4c11-bbb5-b5742f774974",
+  "version": 1,
+  "nodes": [
+    {
+      "id": "0ae1ad2e-29bb-479d-ac97-a663162d20e7",
+      "type": "Page",
+      "x": 100,
+      "y": 100,
+      "parameters": {
+        "title": "Home",
+        "urlPath": "home"
+      },
+      "children": [
+        "b8d78eea-b7be-4cb0-91a8-faa403f9d002"
+      ]
+    },
+    {
+      "id": "b8d78eea-b7be-4cb0-91a8-faa403f9d002",
+      "type": "Text",
+      "parameters": {
+        "text": "Hello World!",
+        "fontSize": {
+          "value": 32,
+          "unit": "px"
+        },
+        "textAlignX": "center"
+      },
+      "parent": "0ae1ad2e-29bb-479d-ac97-a663162d20e7"
+    }
+  ]
+}

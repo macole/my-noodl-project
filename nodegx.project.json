@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opennoodl.dev/schemas/project-v2.json",
+  "name": "NGX016_Start",
+  "version": "4",
+  "nodegxVersion": "1.1.0",
+  "modified": "2026-08-08T22:18:30.772Z",
+  "structure": {
+    "componentsDir": "components",
+    "assetsDir": "assets"
+  },
+  "runtimeVersion": "react19",
+  "rootNodeId": "a7edbb8f-4ca1-4880-b80a-a025145c5c7c",
+  "metadata": {
+    "title": "Hello World Project",
+    "description": "A simple starter project"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opennoodl.dev/schemas/nodes-v2.json",
+  "componentId": "68a50753-4ae0-4f56-a2c5-a8bdf8432d90",
+  "version": 1,
+  "nodes": [
+    {
+      "id": "a7edbb8f-4ca1-4880-b80a-a025145c5c7c",
+      "type": "Router",
+      "x": 100,
+      "y": 100,
+      "parameters": {
+        "name": "Main",
+        "pages": {
+          "startPage": "/#__page__/Home",
+          "routes": [
+            "/#__page__/Home"
+          ]
+        }
+      }
+    }
+  ]
+}

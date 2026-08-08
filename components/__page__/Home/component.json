@@ -1,0 +1,8 @@
+{
+  "$schema": "https://opennoodl.dev/schemas/component-v2.json",
+  "id": "e4ba1560-3a22-4c11-bbb5-b5742f774974",
+  "name": "Home",
+  "path": "/#__page__/Home",
+  "type": "visual",
+  "modified": "2026-08-08T22:18:30.772Z"
+}
